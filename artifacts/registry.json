@@ -1,0 +1,1679 @@
+{
+  "Alabama": {
+    "state": "Alabama",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.376113669941978,
+      "rmse": 12266826.775372133,
+      "mae": 11047216.927294914,
+      "seconds": 2.06
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.376113669941978,
+        "rmse": 12266826.775372133,
+        "mae": 11047216.927294914,
+        "seconds": 2.06
+      },
+      "prophet": {
+        "mape": 9.810591065921091,
+        "rmse": 22768117.87331039,
+        "mae": 19273816.96533737,
+        "seconds": 0.45
+      },
+      "xgboost": {
+        "mape": 5.712448396645844,
+        "rmse": 12582366.128364705,
+        "mae": 11620913.450000007,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.4484982107529145,
+        "rmse": 12436410.694892347,
+        "mae": 10853981.46278739,
+        "seconds": 1.38
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Alabama__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Arizona": {
+    "state": "Arizona",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 6.441432161366356,
+      "rmse": 16391979.691320362,
+      "mae": 14346406.480800062,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 6.5798366559543835,
+        "rmse": 17054000.761082962,
+        "mae": 14753226.56751309,
+        "seconds": 2.32
+      },
+      "prophet": {
+        "mape": 7.037393128159961,
+        "rmse": 19561055.875024665,
+        "mae": 14525428.575333286,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 8.628924707770706,
+        "rmse": 21685597.843989164,
+        "mae": 19232086.212500013,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 6.441432161366356,
+        "rmse": 16391979.691320362,
+        "mae": 14346406.480800062,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Arizona__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Arkansas": {
+    "state": "Arkansas",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 5.180418066111382,
+      "rmse": 6026063.6682924675,
+      "mae": 5536296.5375,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 7.332218413063036,
+        "rmse": 9966387.396180639,
+        "mae": 8286888.340090493,
+        "seconds": 3.32
+      },
+      "prophet": {
+        "mape": 8.73072557020661,
+        "rmse": 11068137.923481625,
+        "mae": 9100182.73083484,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.180418066111382,
+        "rmse": 6026063.6682924675,
+        "mae": 5536296.5375,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.966944558534876,
+        "rmse": 6886099.059205863,
+        "mae": 6535173.855665363,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Arkansas__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "California": {
+    "state": "California",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 4.990398650488085,
+      "rmse": 50373423.51829857,
+      "mae": 41916755.77182321,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 6.06245185406975,
+        "rmse": 57701218.694833234,
+        "mae": 51887213.248972625,
+        "seconds": 2.58
+      },
+      "prophet": {
+        "mape": 7.681727692643459,
+        "rmse": 76791765.04796742,
+        "mae": 62077011.61090024,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.1615854856141254,
+        "rmse": 49312434.25551058,
+        "mae": 43492709.44999996,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 4.990398650488085,
+        "rmse": 50373423.51829857,
+        "mae": 41916755.77182321,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/California__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Colorado": {
+    "state": "Colorado",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 4.891520824081795,
+      "rmse": 9660596.846226677,
+      "mae": 8388347.328310721,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.520294578323092,
+        "rmse": 11229897.5141987,
+        "mae": 9755493.318893265,
+        "seconds": 2.87
+      },
+      "prophet": {
+        "mape": 8.419534778576264,
+        "rmse": 16789925.534129675,
+        "mae": 14046536.410909008,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 6.0897870900864675,
+        "rmse": 11766433.043321315,
+        "mae": 10628750.7625,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 4.891520824081795,
+        "rmse": 9660596.846226677,
+        "mae": 8388347.328310721,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Colorado__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Connecticut": {
+    "state": "Connecticut",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.751348764389276,
+      "rmse": 4952630.401802397,
+      "mae": 4268220.991068408,
+      "seconds": 0.68
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.751348764389276,
+        "rmse": 4952630.401802397,
+        "mae": 4268220.991068408,
+        "seconds": 0.68
+      },
+      "prophet": {
+        "mape": 10.517316918753306,
+        "rmse": 10054546.362825884,
+        "mae": 9048319.826640995,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.350523387747212,
+        "rmse": 5496607.137069415,
+        "mae": 4587906.500000002,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.000630446923038,
+        "rmse": 5493404.91716502,
+        "mae": 4535831.598599125,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Connecticut__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Florida": {
+    "state": "Florida",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.906525578568866,
+      "rmse": 45803506.40743738,
+      "mae": 37001431.693871975,
+      "seconds": 2.22
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.906525578568866,
+        "rmse": 45803506.40743738,
+        "mae": 37001431.693871975,
+        "seconds": 2.22
+      },
+      "prophet": {
+        "mape": 6.775940080155037,
+        "rmse": 57085102.59629253,
+        "mae": 49254920.6717329,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.109632880796823,
+        "rmse": 47321227.30385938,
+        "mae": 38553168.12499997,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.086304309284806,
+        "rmse": 47880870.087536156,
+        "mae": 38667638.737507775,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Florida__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Georgia": {
+    "state": "Georgia",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.348485822751904,
+      "rmse": 22112065.414128143,
+      "mae": 20106586.068031333,
+      "seconds": 1.81
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.348485822751904,
+        "rmse": 22112065.414128143,
+        "mae": 20106586.068031333,
+        "seconds": 1.81
+      },
+      "prophet": {
+        "mape": 12.053282785696664,
+        "rmse": 50015152.92603668,
+        "mae": 43829031.851993695,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.518975850400715,
+        "rmse": 23697364.08796195,
+        "mae": 19992928.4625,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.385574443081014,
+        "rmse": 22198369.424653415,
+        "mae": 20228108.827629685,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Georgia__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Illinois": {
+    "state": "Illinois",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.140779868593426,
+      "rmse": 19024544.192344382,
+      "mae": 16008723.508857563,
+      "seconds": 0.12
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.6643102237541685,
+        "rmse": 21246290.066921636,
+        "mae": 18060696.27356101,
+        "seconds": 2.57
+      },
+      "prophet": {
+        "mape": 8.402868140443259,
+        "rmse": 30122554.622249514,
+        "mae": 25324117.214764938,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 5.262201843634359,
+        "rmse": 19282191.37304344,
+        "mae": 16199606.975000001,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.140779868593426,
+        "rmse": 19024544.192344382,
+        "mae": 16008723.508857563,
+        "seconds": 0.12
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Illinois__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Indiana": {
+    "state": "Indiana",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.077562531690405,
+      "rmse": 12502069.300167656,
+      "mae": 11011761.130691439,
+      "seconds": 2.14
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.077562531690405,
+        "rmse": 12502069.300167656,
+        "mae": 11011761.130691439,
+        "seconds": 2.14
+      },
+      "prophet": {
+        "mape": 10.169132866966171,
+        "rmse": 25166447.216377985,
+        "mae": 21397089.752127763,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 5.25554457192945,
+        "rmse": 13207450.459591482,
+        "mae": 11167060.149999999,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.21028185573823,
+        "rmse": 12755458.705372864,
+        "mae": 11369537.731228769,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Indiana__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Iowa": {
+    "state": "Iowa",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.432403419450953,
+      "rmse": 7184902.079023478,
+      "mae": 6275796.405707421,
+      "seconds": 2.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.432403419450953,
+        "rmse": 7184902.079023478,
+        "mae": 6275796.405707421,
+        "seconds": 2.11
+      },
+      "prophet": {
+        "mape": 8.840194846446693,
+        "rmse": 11808361.54957206,
+        "mae": 9700558.647398487,
+        "seconds": 0.08
+      },
+      "xgboost": {
+        "mape": 5.454908549136768,
+        "rmse": 7306892.202149104,
+        "mae": 6274821.562500004,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.472569404745829,
+        "rmse": 7266907.289941735,
+        "mae": 6329745.186952183,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Iowa__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Kansas": {
+    "state": "Kansas",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 5.266397350678933,
+      "rmse": 5455000.779658984,
+      "mae": 4610358.437500004,
+      "seconds": 0.12
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.732487573459586,
+        "rmse": 5410916.2585335,
+        "mae": 5087172.012126634,
+        "seconds": 1.58
+      },
+      "prophet": {
+        "mape": 7.50637733882325,
+        "rmse": 8237713.911021378,
+        "mae": 6361170.697413793,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 5.266397350678933,
+        "rmse": 5455000.779658984,
+        "mae": 4610358.437500004,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.70863925180639,
+        "rmse": 5384948.672914965,
+        "mae": 5052615.99015224,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Kansas__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Kentucky": {
+    "state": "Kentucky",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.1405223361458185,
+      "rmse": 10020771.833600812,
+      "mae": 8573453.509622484,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.504928341472931,
+        "rmse": 10060228.06825708,
+        "mae": 9382854.457267363,
+        "seconds": 2.38
+      },
+      "prophet": {
+        "mape": 9.042721373141745,
+        "rmse": 17938068.56535108,
+        "mae": 14791559.974757034,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.153679296788058,
+        "rmse": 9917964.430226944,
+        "mae": 8611786.775000002,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.1405223361458185,
+        "rmse": 10020771.833600812,
+        "mae": 8573453.509622484,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Kentucky__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Louisiana": {
+    "state": "Louisiana",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 6.233037145967992,
+      "rmse": 13667283.219590252,
+      "mae": 11472091.275187332,
+      "seconds": 2.5
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 6.233037145967992,
+        "rmse": 13667283.219590252,
+        "mae": 11472091.275187332,
+        "seconds": 2.5
+      },
+      "prophet": {
+        "mape": 10.478893698715746,
+        "rmse": 21311900.645272538,
+        "mae": 17939744.379061617,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 8.412645636016581,
+        "rmse": 18595699.863429375,
+        "mae": 15448419.5,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 6.291501134095895,
+        "rmse": 13861258.054301336,
+        "mae": 11596914.253580194,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Louisiana__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Maine": {
+    "state": "Maine",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.143095851743426,
+      "rmse": 2411667.9331681803,
+      "mae": 1882082.9092841288,
+      "seconds": 0.72
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.143095851743426,
+        "rmse": 2411667.9331681803,
+        "mae": 1882082.9092841288,
+        "seconds": 0.72
+      },
+      "prophet": {
+        "mape": 18.387493398714284,
+        "rmse": 8683689.745621402,
+        "mae": 8323783.08100761,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 5.264365765280115,
+        "rmse": 2912942.686760762,
+        "mae": 2353993.5125,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 4.183263904616109,
+        "rmse": 2436555.1606444023,
+        "mae": 1881293.2931985958,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Maine__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Maryland": {
+    "state": "Maryland",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.015550393984952,
+      "rmse": 8449909.364819527,
+      "mae": 6281325.631620459,
+      "seconds": 1.75
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.015550393984952,
+        "rmse": 8449909.364819527,
+        "mae": 6281325.631620459,
+        "seconds": 1.75
+      },
+      "prophet": {
+        "mape": 11.240690819268846,
+        "rmse": 19122581.200831667,
+        "mae": 17315907.590540152,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 6.546802925087637,
+        "rmse": 11501866.156574795,
+        "mae": 10182035.612499993,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 4.695585728766647,
+        "rmse": 9111873.254631307,
+        "mae": 7298165.968587544,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Maryland__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Massachusetts": {
+    "state": "Massachusetts",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 4.0302013155660825,
+      "rmse": 9514425.811089912,
+      "mae": 7204754.337500002,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.480250591584139,
+        "rmse": 10378718.652668586,
+        "mae": 8265769.6256800145,
+        "seconds": 2.39
+      },
+      "prophet": {
+        "mape": 10.034773976611993,
+        "rmse": 19905396.065398823,
+        "mae": 17553874.164942358,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 4.0302013155660825,
+        "rmse": 9514425.811089912,
+        "mae": 7204754.337500002,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 4.5288787588390225,
+        "rmse": 9744706.764963847,
+        "mae": 8212251.7320990525,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Massachusetts__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Michigan": {
+    "state": "Michigan",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.479281681758788,
+      "rmse": 15109469.465061665,
+      "mae": 12745830.763976462,
+      "seconds": 1.71
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.479281681758788,
+        "rmse": 15109469.465061665,
+        "mae": 12745830.763976462,
+        "seconds": 1.71
+      },
+      "prophet": {
+        "mape": 11.443424737675082,
+        "rmse": 35509256.10380024,
+        "mae": 31793232.78736081,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.109665806199806,
+        "rmse": 17477466.77031491,
+        "mae": 14057382.550000012,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 4.54264192343718,
+        "rmse": 15212764.487105647,
+        "mae": 12959807.685416654,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Michigan__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Minnesota": {
+    "state": "Minnesota",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 5.103546745296436,
+      "rmse": 8577164.46630409,
+      "mae": 7773750.400000002,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.154211953477545,
+        "rmse": 9355654.231251875,
+        "mae": 7982226.120863151,
+        "seconds": 2.84
+      },
+      "prophet": {
+        "mape": 11.520974008667134,
+        "rmse": 19540369.732697677,
+        "mae": 17108651.753609266,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.103546745296436,
+        "rmse": 8577164.46630409,
+        "mae": 7773750.400000002,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.287536059928575,
+        "rmse": 9171636.917238897,
+        "mae": 8009163.960733049,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Minnesota__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Mississippi": {
+    "state": "Mississippi",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 4.987181078904435,
+      "rmse": 6852234.829020515,
+      "mae": 6024332.302332705,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.658055639776502,
+        "rmse": 7628021.965086839,
+        "mae": 6982728.278118085,
+        "seconds": 1.9
+      },
+      "prophet": {
+        "mape": 17.796803867133598,
+        "rmse": 22514532.068365324,
+        "mae": 21367975.58805672,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.1136601638171815,
+        "rmse": 7029386.151304976,
+        "mae": 6335301.499999998,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 4.987181078904435,
+        "rmse": 6852234.829020515,
+        "mae": 6024332.302332705,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Mississippi__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Missouri": {
+    "state": "Missouri",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.862086059524428,
+      "rmse": 12015585.826941991,
+      "mae": 11188279.880762815,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 13.829224398052354,
+        "rmse": 29899021.782944396,
+        "mae": 27190201.407007538,
+        "seconds": 2.38
+      },
+      "prophet": {
+        "mape": 11.293465583080568,
+        "rmse": 24006104.6462813,
+        "mae": 20889300.35015871,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 7.041339578201756,
+        "rmse": 14747996.341106942,
+        "mae": 13446998.575,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.862086059524428,
+        "rmse": 12015585.826941991,
+        "mae": 11188279.880762815,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Missouri__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Nebraska": {
+    "state": "Nebraska",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 5.939422532502911,
+      "rmse": 3909771.217757743,
+      "mae": 3625883.012500002,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 11.294217934162898,
+        "rmse": 7560254.69676832,
+        "mae": 6727204.00163759,
+        "seconds": 1.36
+      },
+      "prophet": {
+        "mape": 14.253255548962732,
+        "rmse": 9320931.35140064,
+        "mae": 8527994.959829919,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.939422532502911,
+        "rmse": 3909771.217757743,
+        "mae": 3625883.012500002,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 6.540687433116853,
+        "rmse": 4623224.332250579,
+        "mae": 4112976.7516271733,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Nebraska__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Nevada": {
+    "state": "Nevada",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 6.31366876208474,
+      "rmse": 7017024.771727756,
+      "mae": 6355281.412499998,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 6.485820886994288,
+        "rmse": 7519559.286396811,
+        "mae": 6664504.42057066,
+        "seconds": 1.16
+      },
+      "prophet": {
+        "mape": 8.287789758666712,
+        "rmse": 10339108.625654671,
+        "mae": 7882412.072008265,
+        "seconds": 0.08
+      },
+      "xgboost": {
+        "mape": 6.31366876208474,
+        "rmse": 7017024.771727756,
+        "mae": 6355281.412499998,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 6.556175778525958,
+        "rmse": 7672127.230327519,
+        "mae": 6753358.420499377,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Nevada__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "New Hampshire": {
+    "state": "New Hampshire",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.019219974870061,
+      "rmse": 3144895.5474661295,
+      "mae": 2719594.3871640526,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 653.260258422338,
+        "rmse": 360339979.7135822,
+        "mae": 356273553.8432144,
+        "seconds": 0.7
+      },
+      "prophet": {
+        "mape": 11.843411973911163,
+        "rmse": 7068870.901884643,
+        "mae": 6280235.613317772,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.1537427719299505,
+        "rmse": 3205337.4334740206,
+        "mae": 2752803.750000001,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.019219974870061,
+        "rmse": 3144895.5474661295,
+        "mae": 2719594.3871640526,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/New_Hampshire__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "New Mexico": {
+    "state": "New Mexico",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 6.367917853777912,
+      "rmse": 5297883.038767791,
+      "mae": 4586945.008147237,
+      "seconds": 1.49
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 6.367917853777912,
+        "rmse": 5297883.038767791,
+        "mae": 4586945.008147237,
+        "seconds": 1.49
+      },
+      "prophet": {
+        "mape": 10.506137378969566,
+        "rmse": 8755494.001661813,
+        "mae": 7118901.667639281,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 7.885713403185074,
+        "rmse": 6675146.731659557,
+        "mae": 5722274.400000003,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 6.847077888881523,
+        "rmse": 5901549.431136731,
+        "mae": 5036416.4397489475,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/New_Mexico__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "New York": {
+    "state": "New York",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.231217069294288,
+      "rmse": 22031183.607688874,
+      "mae": 18358894.277206577,
+      "seconds": 2.64
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.231217069294288,
+        "rmse": 22031183.607688874,
+        "mae": 18358894.277206577,
+        "seconds": 2.64
+      },
+      "prophet": {
+        "mape": 9.730067531822794,
+        "rmse": 45848997.3500166,
+        "mae": 40540287.298944086,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.010163452774517,
+        "rmse": 25286220.76773224,
+        "mae": 21046965.462500013,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 4.23839819947001,
+        "rmse": 22036574.966388498,
+        "mae": 18396247.61549809,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/New_York__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "North Carolina": {
+    "state": "North Carolina",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.538215808470709,
+      "rmse": 21854973.870273475,
+      "mae": 19133600.92021893,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.589160405922831,
+        "rmse": 21648825.67135529,
+        "mae": 19529772.34596032,
+        "seconds": 2.68
+      },
+      "prophet": {
+        "mape": 13.142197265038202,
+        "rmse": 50218705.5929847,
+        "mae": 44691403.086660355,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 6.268652872701633,
+        "rmse": 24030324.83648083,
+        "mae": 21556577.712500006,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.538215808470709,
+        "rmse": 21854973.870273475,
+        "mae": 19133600.92021893,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/North_Carolina__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Ohio": {
+    "state": "Ohio",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 4.912450716245601,
+      "rmse": 22168134.474486753,
+      "mae": 17418955.162500024,
+      "seconds": 0.12
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.415457282549268,
+        "rmse": 21748341.865280665,
+        "mae": 19843771.75983593,
+        "seconds": 2.22
+      },
+      "prophet": {
+        "mape": 9.606251507544778,
+        "rmse": 40826179.77985707,
+        "mae": 33819184.893491894,
+        "seconds": 0.35
+      },
+      "xgboost": {
+        "mape": 4.912450716245601,
+        "rmse": 22168134.474486753,
+        "mae": 17418955.162500024,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.1662129061064395,
+        "rmse": 21165676.793169692,
+        "mae": 18675600.141192757,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Ohio__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Oklahoma": {
+    "state": "Oklahoma",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 4.786647532339567,
+      "rmse": 8231631.163940091,
+      "mae": 6726895.487499997,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.16231911818859,
+        "rmse": 8490533.759516135,
+        "mae": 7626890.643785361,
+        "seconds": 0.64
+      },
+      "prophet": {
+        "mape": 6.528611025311474,
+        "rmse": 11425556.803534387,
+        "mae": 9112456.600682452,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 4.786647532339567,
+        "rmse": 8231631.163940091,
+        "mae": 6726895.487499997,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.046162784870717,
+        "rmse": 8039358.026123796,
+        "mae": 7416025.517637309,
+        "seconds": 0.1
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Oklahoma__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Oregon": {
+    "state": "Oregon",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.991936016957255,
+      "rmse": 8100568.649154165,
+      "mae": 6974239.972544195,
+      "seconds": 1.35
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.991936016957255,
+        "rmse": 8100568.649154165,
+        "mae": 6974239.972544195,
+        "seconds": 1.35
+      },
+      "prophet": {
+        "mape": 7.890288827203726,
+        "rmse": 11021975.80676301,
+        "mae": 8507633.807834687,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 6.126797859030228,
+        "rmse": 7300305.4998761425,
+        "mae": 6980607.6125000045,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 6.100153359379378,
+        "rmse": 8417144.422643732,
+        "mae": 7130130.419934288,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Oregon__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Pennsylvania": {
+    "state": "Pennsylvania",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.011566840715617,
+      "rmse": 16769703.370523086,
+      "mae": 14259636.179533884,
+      "seconds": 3.13
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.011566840715617,
+        "rmse": 16769703.370523086,
+        "mae": 14259636.179533884,
+        "seconds": 3.13
+      },
+      "prophet": {
+        "mape": 9.863381549137404,
+        "rmse": 38908715.20601712,
+        "mae": 34156200.25836211,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 4.477142358731307,
+        "rmse": 18731045.915120002,
+        "mae": 15642204.062499985,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 4.02430347842073,
+        "rmse": 16712928.449455824,
+        "mae": 14186484.745363168,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Pennsylvania__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Rhode Island": {
+    "state": "Rhode Island",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 3.7517827463512967,
+      "rmse": 1145656.8754279441,
+      "mae": 953198.4374999981,
+      "seconds": 0.12
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 6.314537889811107,
+        "rmse": 2023520.4091827718,
+        "mae": 1700465.6773702856,
+        "seconds": 0.87
+      },
+      "prophet": {
+        "mape": 10.521669181018346,
+        "rmse": 2947878.618933865,
+        "mae": 2703625.9985660994,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 3.7517827463512967,
+        "rmse": 1145656.8754279441,
+        "mae": 953198.4374999981,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 4.242978754043256,
+        "rmse": 1253996.5151081188,
+        "mae": 1121677.724266082,
+        "seconds": 0.12
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Rhode_Island__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "South Carolina": {
+    "state": "South Carolina",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.488239893896935,
+      "rmse": 11857731.848892055,
+      "mae": 10385106.425558321,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.659775650918007,
+        "rmse": 11828905.491557702,
+        "mae": 10901077.185644511,
+        "seconds": 1.96
+      },
+      "prophet": {
+        "mape": 12.772385960252988,
+        "rmse": 26650874.609698225,
+        "mae": 23834427.58816491,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.881210082899184,
+        "rmse": 12871945.294567727,
+        "mae": 11356634.912499994,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 5.488239893896935,
+        "rmse": 11857731.848892055,
+        "mae": 10385106.425558321,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/South_Carolina__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "South Dakota": {
+    "state": "South Dakota",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 5.48924961474033,
+      "rmse": 1848309.8952729753,
+      "mae": 1527586.9258096693,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.888309808639734,
+        "rmse": 1973571.8921334008,
+        "mae": 1637667.0796013721,
+        "seconds": 0.44
+      },
+      "prophet": {
+        "mape": 15.522391794131446,
+        "rmse": 4645471.067054426,
+        "mae": 4243691.409799136,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 6.693969896955587,
+        "rmse": 2102600.5865138634,
+        "mae": 1834870.0999999987,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.48924961474033,
+        "rmse": 1848309.8952729753,
+        "mae": 1527586.9258096693,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/South_Dakota__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Tennessee": {
+    "state": "Tennessee",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 4.850971481247312,
+      "rmse": 14324199.36151982,
+      "mae": 12037372.637500003,
+      "seconds": 0.12
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.367266555085339,
+        "rmse": 14500993.034929473,
+        "mae": 13660603.735306423,
+        "seconds": 2.09
+      },
+      "prophet": {
+        "mape": 10.805899286882683,
+        "rmse": 30607968.09219073,
+        "mae": 26847935.686634526,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 4.850971481247312,
+        "rmse": 14324199.36151982,
+        "mae": 12037372.637500003,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.610209128060863,
+        "rmse": 15158158.035963694,
+        "mae": 14431929.487684302,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Tennessee__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Texas": {
+    "state": "Texas",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.887592103786465,
+      "rmse": 59676528.88029758,
+      "mae": 51761382.97758938,
+      "seconds": 2.5
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.887592103786465,
+        "rmse": 59676528.88029758,
+        "mae": 51761382.97758938,
+        "seconds": 2.5
+      },
+      "prophet": {
+        "mape": 11.491174680669959,
+        "rmse": 112426821.27561966,
+        "mae": 98064814.7455867,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 6.24045693279194,
+        "rmse": 61685276.7616801,
+        "mae": 55377471.349999994,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 6.157628625174995,
+        "rmse": 62443884.18051595,
+        "mae": 55568521.85819943,
+        "seconds": 0.12
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Texas__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Utah": {
+    "state": "Utah",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 6.038696667558158,
+      "rmse": 5986231.4802742805,
+      "mae": 4742434.125000006,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 8.624734397883568,
+        "rmse": 8553914.945155812,
+        "mae": 7383897.9853673,
+        "seconds": 0.83
+      },
+      "prophet": {
+        "mape": 8.68203264293452,
+        "rmse": 8891343.0561415,
+        "mae": 6733734.389484007,
+        "seconds": 0.08
+      },
+      "xgboost": {
+        "mape": 6.038696667558158,
+        "rmse": 5986231.4802742805,
+        "mae": 4742434.125000006,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 6.999009022074151,
+        "rmse": 6663598.802533038,
+        "mae": 5874906.52994526,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Utah__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Vermont": {
+    "state": "Vermont",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 3.070864429371914,
+      "rmse": 691053.285464621,
+      "mae": 510736.2570991679,
+      "seconds": 0.43
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 3.070864429371914,
+        "rmse": 691053.285464621,
+        "mae": 510736.2570991679,
+        "seconds": 0.43
+      },
+      "prophet": {
+        "mape": 9.833662261311149,
+        "rmse": 1869777.1634508995,
+        "mae": 1771352.578673537,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 3.4337071264416763,
+        "rmse": 735858.0891736326,
+        "mae": 633653.1249999991,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 2.9426806992297228,
+        "rmse": 688385.0157055904,
+        "mae": 545896.0318556954,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Vermont__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Virginia": {
+    "state": "Virginia",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 5.158600852990496,
+      "rmse": 16210013.21686337,
+      "mae": 14514119.162500016,
+      "seconds": 0.12
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.329479836710867,
+        "rmse": 16260837.041039018,
+        "mae": 15123987.59357877,
+        "seconds": 2.21
+      },
+      "prophet": {
+        "mape": 10.311124830912991,
+        "rmse": 32996557.117932137,
+        "mae": 28442292.50189969,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 5.158600852990496,
+        "rmse": 16210013.21686337,
+        "mae": 14514119.162500016,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.851233122196256,
+        "rmse": 18487504.514412586,
+        "mae": 17001423.37690045,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Virginia__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Washington": {
+    "state": "Washington",
+    "best_model": "lstm",
+    "best_metrics": {
+      "mape": 4.789809794750526,
+      "rmse": 9885097.706354689,
+      "mae": 8878481.591064356,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.019921536855384,
+        "rmse": 11150325.402757933,
+        "mae": 9533619.588974737,
+        "seconds": 2.98
+      },
+      "prophet": {
+        "mape": 7.1877147258194105,
+        "rmse": 16159385.121537302,
+        "mae": 12819468.122228075,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 6.059538225331658,
+        "rmse": 12053150.908160012,
+        "mae": 11080915.249999996,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 4.789809794750526,
+        "rmse": 9885097.706354689,
+        "mae": 8878481.591064356,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Washington__lstm.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "West Virginia": {
+    "state": "West Virginia",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 5.268052426468761,
+      "rmse": 4698276.522014761,
+      "mae": 4032707.1714097615,
+      "seconds": 1.02
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.268052426468761,
+        "rmse": 4698276.522014761,
+        "mae": 4032707.1714097615,
+        "seconds": 1.02
+      },
+      "prophet": {
+        "mape": 7.549068231997588,
+        "rmse": 6669709.480413156,
+        "mae": 5440620.318027243,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 6.155268955723048,
+        "rmse": 5455922.4892326305,
+        "mae": 4663529.399999995,
+        "seconds": 0.13
+      },
+      "lstm": {
+        "mape": 5.374201191167617,
+        "rmse": 4879113.520103939,
+        "mae": 4124287.935689155,
+        "seconds": 0.13
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/West_Virginia__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Wisconsin": {
+    "state": "Wisconsin",
+    "best_model": "arima",
+    "best_metrics": {
+      "mape": 4.8978163021586,
+      "rmse": 8733248.760927398,
+      "mae": 7593837.490914438,
+      "seconds": 0.85
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 4.8978163021586,
+        "rmse": 8733248.760927398,
+        "mae": 7593837.490914438,
+        "seconds": 0.85
+      },
+      "prophet": {
+        "mape": 10.719430861610551,
+        "rmse": 18469603.321841564,
+        "mae": 16074836.658239141,
+        "seconds": 0.1
+      },
+      "xgboost": {
+        "mape": 5.187843782581794,
+        "rmse": 9225691.52817301,
+        "mae": 7800378.299999997,
+        "seconds": 0.12
+      },
+      "lstm": {
+        "mape": 5.06333958666933,
+        "rmse": 9313290.127790889,
+        "mae": 7587408.722112745,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Wisconsin__arima.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  },
+  "Wyoming": {
+    "state": "Wyoming",
+    "best_model": "xgboost",
+    "best_metrics": {
+      "mape": 4.878634714017921,
+      "rmse": 1223060.0589612396,
+      "mae": 1025014.2374999989,
+      "seconds": 0.11
+    },
+    "all_metrics": {
+      "arima": {
+        "mape": 5.209039479245174,
+        "rmse": 1349483.4984345597,
+        "mae": 1139352.6198958359,
+        "seconds": 0.61
+      },
+      "prophet": {
+        "mape": 15.13376235110564,
+        "rmse": 3394318.918455028,
+        "mae": 3161930.912909836,
+        "seconds": 0.09
+      },
+      "xgboost": {
+        "mape": 4.878634714017921,
+        "rmse": 1223060.0589612396,
+        "mae": 1025014.2374999989,
+        "seconds": 0.11
+      },
+      "lstm": {
+        "mape": 4.898770117290538,
+        "rmse": 1190695.3617847285,
+        "mae": 1040219.2761591645,
+        "seconds": 0.11
+      }
+    },
+    "artifact_path": "/home/claude/forecasting_system/artifacts/Wyoming__xgboost.pkl",
+    "n_obs": 188,
+    "last_date": "2023-12-03"
+  }
+}
